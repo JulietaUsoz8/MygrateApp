@@ -1,0 +1,104 @@
+@{
+    ViewData["Title"] = "LogIn";
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>UniMatch - LogIn</title>
+</head>
+
+<body class="">
+
+    <header class="mygrate-header">
+        <a href='@Url.Action("Landing", "Home")' class="mygrate-logo-link">
+            <img src="~/Captura de pantalla 2025-11-05 145554.png" alt="MygrateApp Logo" class="mygrate-logo-img">
+        </a>       
+        <nav class="mygrate-nav">
+            <ul class="mygrate-nav-list">
+                <li class="mygrate-nav-item"><a href='@Url.Action("Guias", "Home")' class="mygrate-nav-link ">Guias</a></li>
+                <li class="mygrate-nav-item"><a  href='@Url.Action("Trabajos", "Home")' class="mygrate-nav-link">Trabajos</a></li>
+                   <li class="mygrate-nav-item"><a   href='@Url.Action("Ubicaciones", "Home")'class="mygrate-nav-link">Ubicaciones</a></li>
+                      <li class="mygrate-nav-item"><a   href='@Url.Action("Palabras", "Home")' class="mygrate-nav-link">Palabras</a></li>
+                         <li class="mygrate-nav-item"><a   href='@Url.Action("Documentación", "Home")' class="mygrate-nav-link">Leyes</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+      <main class="mygrate-docs-main">
+    <div class="mygrate-docs-container">
+        <div class="mygrate-docs-header">
+            <h1 class="mygrate-docs-title">Trabajos</h1>
+            <p class="mygrate-docs-subtitle">Información sobre trabajos de bajos requisitos</p>
+            <div class="mygrate-docs-divider"></div>
+        </div>
+<section cite="trabajoInfo">
+        <div class="mygrate-docs-grid">
+            
+                <article class="mygrate-law-card">
+                    <div class="mygrate-law-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                            <line x1="16" y1="13" x2="8" y2="13"></line>
+                            <line x1="16" y1="17" x2="8" y2="17"></line>
+                            <polyline points="10 9 9 9 8 9"></polyline>
+                        </svg>
+                    </div>
+                    <div class="mygrate-law-content">
+                        <h2 class="mygrate-law-title">@ViewBag.Trabajo.Nombre</h2>
+                        <span class="mygrate-law-badge">@ViewBag.Trabajo.Requisitos</span>
+                            <span class="mygrate-law-badge">@ViewBag.Trabajo.Sueldo</span>
+                        <p class="mygrate-law-description">@ViewBag.Trabajo.Descripcion</p>
+                    </div>
+                    <div class="mygrate-law-decoration"></div>
+                </article>
+            
+        </div>
+    </div>
+</section>
+</main>
+   <footer id="contacto" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="footer-logo-icon">M</div>
+                        <span class="footer-logo-text">MygrateApp</span>
+                    </div>
+                    <p>Facilitando la integración de migrantes y refugiados en Alemania con herramientas accesibles y apoyo continuo.</p>
+                </div>
+                
+                <div>
+                    <h4>Servicios</h4>
+                    <ul class="footer-links">
+                        <li><a href='@Url.Action("Documentación", "Home")'>Leyes</a></li>
+                        <li><a href='@Url.Action("Ubicaciones", "Home")'>Ubicaciones</a></li>
+                        <li><a  href='@Url.Action("Palabras", "Home")'>Frases</a></li>
+                        <li><a  href='@Url.Action("Guias", "Home")'>Guías</a></li>
+                        <li><a href="#">Trabajos</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4>Contacto</h4>
+                    <ul class="footer-contact">
+                        <li>info@mygrateapp.de</li>
+                        <li>Alemania</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2026 MygrateApp. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>

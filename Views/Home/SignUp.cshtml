@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="~/css/site.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Sign Up - Estudiante</title>
+</head>
+<body class="mygrate-body">
+    <header class="mygrate-header">
+        <a href='@Url.Action("Landing", "Home")' class="mygrate-logo-link">
+            <img src="~/Captura de pantalla 2025-11-05 145554.png" alt="MygrateApp Logo" class="mygrate-logo-img">
+        </a>       
+        <nav class="mygrate-nav">
+            <ul class="mygrate-nav-list">
+                <li class="mygrate-nav-item"><a href='@Url.Action("SignUp", "Home")' class="mygrate-nav-link mygrate-nav-active">SignUp</a></li>
+                <li class="mygrate-nav-item"><a href='@Url.Action("LogIn", "Home")' class="mygrate-nav-link">LogIn</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="mygrate-main">
+        <div class="mygrate-form-wrapper">
+            <div class="mygrate-form-container">
+                <h1 class="mygrate-title">Sign Up</h1>
+                <h2 class="mygrate-subtitle">¡Bienvenido a MygrateApp!</h2>
+                
+                <form action='@Url.Action("SignUpGuardar", "Home")' method="POST" class="mygrate-form">
+                    <input type="text" name="Nombre" placeholder="Nombre" class="mygrate-input" required />
+                    <input type="text" name="Apellido" placeholder="Apellido" class="mygrate-input" required />
+                    <input type="text" name="Username" placeholder="Nombre de usuario" class="mygrate-input" required />
+                    <input type="text" name="Nacionalidad" placeholder="Nacionalidad" class="mygrate-input" required />
+                    <input type="text" name="DNI" placeholder="DNI" class="mygrate-input" required />
+                    <input type="password" name="contrasenia" placeholder="Contraseña" class="mygrate-input" required />
+                    
+                    <button type="submit" class="mygrate-btn-primary">Registrarse</button>
+                </form>
+
+                <p class="mygrate-form-footer">
+                    ¿Ya tienes cuenta? <a href='@Url.Action("LogIn", "Home")' class="mygrate-link">Inicia sesión</a>
+                </p>
+            </div>
+        </div>
+    </main>
+  <!-- Footer -->
+    <footer id="contacto" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="footer-logo-icon">M</div>
+                        <span class="footer-logo-text">MygrateApp</span>
+                    </div>
+                    <p>Facilitando la integración de migrantes y refugiados en Alemania con herramientas accesibles y apoyo continuo.</p>
+                </div>
+                
+                <div>
+                    <h4>Servicios</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Leyes</a></li>
+                        <li><a href="#">Ubicaciones</a></li>
+                        <li><a href="#">Frases</a></li>
+                        <li><a href="#">Guías</a></li>
+                        <li><a href="#">Trabajos</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4>Contacto</h4>
+                    <ul class="footer-contact">
+                        <li>info@mygrateapp.de</li>
+                        <li>Alemania</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2026 MygrateApp. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+    </body>

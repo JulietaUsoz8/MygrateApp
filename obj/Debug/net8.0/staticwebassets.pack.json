@@ -1,0 +1,109 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\julie\\PrimerProyecto\\wwwroot\\GUIA1.jpg",
+      "PackagePath": "staticwebassets\\GUIA1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\julie\\PrimerProyecto\\wwwroot\\GUIA2.avif",
+      "PackagePath": "staticwebassets\\GUIA2.avif"
+    },
+    {
+      "Id": "C:\\Users\\julie\\PrimerProyecto\\wwwroot\\GUIA3.jpg",
+      "PackagePath": "staticwebassets\\GUIA3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\julie\\PrimerProyecto\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\julie\\PrimerProyecto\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\julie\\PrimerProyecto\\wwwroot\\img\\GUIA4.jpg",
+      "PackagePath": "staticwebassets\\img\\GUIA4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\julie\\PrimerProyecto\\wwwroot\\img\\GUIA5.jpg",
+      "PackagePath": "staticwebassets\\img\\GUIA5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\julie\\PrimerProyecto\\wwwroot\\img\\can-you-explain-to-me-the-magic-of-marcille-v0-cc7pghpi3b1d1.webp",
+      "PackagePath": "staticwebassets\\img\\can-you-explain-to-me-the-magic-of-marcille-v0-cc7pghpi3b1d1.webp"
+    },
+    {
+      "Id": "C:\\Users\\julie\\PrimerProyecto\\wwwroot\\img\\the-legend-of-zelda-breath-of-the-wild-legend-of-zelda-breath-of-the-wild.gif",
+      "PackagePath": "staticwebassets\\img\\the-legend-of-zelda-breath-of-the-wild-legend-of-zelda-breath-of-the-wild.gif"
+    },
+    {
+      "Id": "C:\\Users\\julie\\PrimerProyecto\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\julie\\PrimerProyecto\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\julie\\PrimerProyecto\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\julie\\PrimerProyecto\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\julie\\PrimerProyecto\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\julie\\PrimerProyecto\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\julie\\PrimerProyecto\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\julie\\PrimerProyecto\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\julie\\PrimerProyecto\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\julie\\PrimerProyecto\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\julie\\PrimerProyecto\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\julie\\PrimerProyecto\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\julie\\PrimerProyecto\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.PrimerProyecto.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.PrimerProyecto.props",
+      "PackagePath": "build\\PrimerProyecto.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.PrimerProyecto.props",
+      "PackagePath": "buildMultiTargeting\\PrimerProyecto.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.PrimerProyecto.props",
+      "PackagePath": "buildTransitive\\PrimerProyecto.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

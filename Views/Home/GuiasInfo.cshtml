@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>UniMatch - LogIn</title>
+</head>
+
+<body class="">
+
+    <header class="mygrate-header">
+        <a href='@Url.Action("Landing", "Home")' class="mygrate-logo-link">
+            <img src="~/Captura de pantalla 2025-11-05 145554.png" alt="MygrateApp Logo" class="mygrate-logo-img">
+        </a>       
+        <nav class="mygrate-nav">
+            <ul class="mygrate-nav-list">
+                <li class="mygrate-nav-item"><a href='@Url.Action("Guias", "Home")' class="mygrate-nav-link ">Guias</a></li>
+                <li class="mygrate-nav-item"><a  href='@Url.Action("Trabajos", "Home")' class="mygrate-nav-link">Trabajos</a></li>
+                   <li class="mygrate-nav-item"><a   href='@Url.Action("Ubicaciones", "Home")'class="mygrate-nav-link">Ubicaciones</a></li>
+                      <li class="mygrate-nav-item"><a   href='@Url.Action("Palabras", "Home")' class="mygrate-nav-link">Palabras</a></li>
+                         <li class="mygrate-nav-item"><a   href='@Url.Action("Documentación", "Home")' class="mygrate-nav-link">Leyes</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+  
+       <main class="mygrate-docs-main">
+  
+
+        <div class="mygrate-docs-grid">
+             
+                 <article class="mygrate-law-card" class="GuiaCard">
+                   
+                    <div class="mygrate-law-content">
+                             
+                          <img src="~/@Url.Content(ViewBag.Guia.Foto)" alt="@ViewBag.Guia.Nombre "  class="GuiaFoto"/>
+                        <h2 class="mygrate-law-title">@ViewBag.Guia.Nombre</h2>
+                        <span class="mygrate-law-badge">@ViewBag.Guia.Funcion</span>
+                        <p>Experiencia: @ViewBag.Guia.Experiencia</p>
+                        <p>Sueldo: @ViewBag.Guia.Sueldo</p>
+                        
+                    </div>
+                    <div class="mygrate-law-decoration"></div>
+                </article>
+            
+        </div>
+    </div>
+
+</main>
+   <footer id="contacto" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="footer-logo-icon">M</div>
+                        <span class="footer-logo-text">MygrateApp</span>
+                    </div>
+                    <p>Facilitando la integración de migrantes y refugiados en Alemania con herramientas accesibles y apoyo continuo.</p>
+                </div>
+                
+                <div>
+                    <h4>Servicios</h4>
+                    <ul class="footer-links">
+                        <li><a href='@Url.Action("Documentación", "Home")'>Leyes</a></li>
+                        <li><a href='@Url.Action("Ubicaciones", "Home")'>Ubicaciones</a></li>
+                        <li><a  href='@Url.Action("Palabras", "Home")'>Frases</a></li>
+                        <li><a  href='@Url.Action("Guias", "Home")'>Guías</a></li>
+                        <li><a href="#">Trabajos</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4>Contacto</h4>
+                    <ul class="footer-contact">
+                        <li>info@mygrateapp.de</li>
+                        <li>Alemania</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2026 MygrateApp. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>

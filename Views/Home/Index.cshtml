@@ -1,0 +1,255 @@
+﻿@{
+    ViewData["Title"] = "Index";
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>UniMatch - Landing</title>
+</head>
+
+
+<div class="landing-page">
+    <!-- Header -->
+     <header class="mygrate-header">
+        <a href='@Url.Action("Landing", "Home")' class="mygrate-logo-link">
+            <img src="~/Captura de pantalla 2025-11-05 145554.png" alt="MygrateApp Logo" class="mygrate-logo-img">
+        </a>       
+        <nav class="mygrate-nav">
+            <ul class="mygrate-nav-list">
+                <li class="mygrate-nav-item"><a href='@Url.Action("SignUp", "Home")' class="mygrate-nav-link ">SignUp</a></li>
+                <li class="mygrate-nav-item"><a href='@Url.Action("LogIn", "Home")' class="mygrate-nav-link">LogIn</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-fade"></div>
+        
+        <div class="hero-content container">
+            <div class="hero-inner">
+                <div class="hero-badge">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>
+                    <span>Tu nuevo comienzo en Alemania</span>
+                </div>
+                
+                <h1 class="text-balance">
+                    Construye tu futuro en <span>Alemania</span>
+                </h1>
+                
+                <p class="hero-description text-pretty">
+                    MygrateApp te acompaña en cada paso de tu proceso migratorio. Accede a información legal, 
+                    ubicaciones esenciales, frases útiles y oportunidades laborales.
+                </p>
+                
+                <div class="hero-buttons">
+                    <a href="#servicios" class="btn btn-primary btn-lg">
+                        Explorar Servicios
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </a>
+                    <a href="#valores" class="btn btn-outline btn-lg">Conocer Más</a>
+                </div>
+                
+                <div class="hero-stats">
+                    <div>
+                        <div class="hero-stat-value">5+</div>
+                        <div class="hero-stat-label">Servicios</div>
+                    </div>
+                    <div>
+                        <div class="hero-stat-value">24/7</div>
+                        <div class="hero-stat-label">Disponible</div>
+                    </div>
+                    <div>
+                        <div class="hero-stat-value">100%</div>
+                        <div class="hero-stat-label">Gratuito</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Valores Section -->
+    <section id="valores" class="valores">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nuestros Valores</h2>
+                <p>Creemos en un mundo donde todos merecen una oportunidad para prosperar.</p>
+            </div>
+            
+            <div class="valores-grid">
+                <!-- Solidaridad -->
+                <div class="valor-card">
+                    <div class="valor-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+                    </div>
+                    <h3>Solidaridad</h3>
+                </div>
+                
+                <!-- Unión -->
+                <div class="valor-card">
+                    <div class="valor-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>
+                    </div>
+                    <h3>Unión</h3>
+                </div>
+                
+                <!-- Apoyo -->
+                <div class="valor-card">
+                    <div class="valor-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 14h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 16"/><path d="m7 20 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9"/><path d="m2 15 6 6"/><path d="M19.5 8.5c.7-.7 1.5-1.6 1.5-2.7A2.73 2.73 0 0 0 16 4a2.78 2.78 0 0 0-5 1.8c0 1.2.8 2 1.5 2.8L16 12Z"/></svg>
+                    </div>
+                    <h3>Apoyo</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios Section -->
+    <section id="servicios" class="servicios">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">SERVICIOS</span>
+                <h2 class="text-balance">Todo lo que necesitas para empezar</h2>
+                <p>Herramientas diseñadas para facilitar tu integración en Alemania, desde información legal hasta oportunidades de empleo.</p>
+            </div>
+            
+            <div class="servicios-grid">
+                <!-- Leyes y Derechos -->
+                <div class="servicio-card">
+                    <div class="servicio-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg>
+                    </div>
+                    <h3>Leyes y Derechos</h3>
+                    <p>Accede a las leyes alemanas relacionadas con tu situación migratoria, derechos de asilo y protección legal.</p>
+                    <a href="#" class="servicio-link">
+                        Saber más
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </a>
+                </div>
+                
+                <!-- Ubicaciones Clave -->
+                <div class="servicio-card">
+                    <div class="servicio-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                    </div>
+                    <h3>Ubicaciones Clave</h3>
+                    <p>Encuentra hospitales, centros de inmigrantes, oficinas de ayuda y servicios públicos cerca de ti.</p>
+                    <a href="#" class="servicio-link">
+                        Saber más
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </a>
+                </div>
+                
+                <!-- Frases en Alemán -->
+                <div class="servicio-card">
+                    <div class="servicio-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg>
+                    </div>
+                    <h3>Frases en Alemán</h3>
+                    <p>Aprende frases esenciales traducidas al alemán para comunicarte en tu día a día.</p>
+                    <a href="#" class="servicio-link">
+                        Saber más
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </a>
+                </div>
+                
+                <!-- Guías y Acompañantes -->
+                <div class="servicio-card">
+                    <div class="servicio-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    </div>
+                    <h3>Guías y Acompañantes</h3>
+                    <p>Conecta con intérpretes, guías turísticos y voluntarios que pueden ayudarte.</p>
+                    <a href="#" class="servicio-link">
+                        Saber más
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </a>
+                </div>
+                
+                <!-- Ofertas de Trabajo -->
+                <div class="servicio-card">
+                    <div class="servicio-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/></svg>
+                    </div>
+                    <h3>Ofertas de Trabajo</h3>
+                    <p>Descubre empleos que no requieren experiencia previa y comienza tu nueva vida laboral.</p>
+                    <a href="#" class="servicio-link">
+                        Saber más
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="cta-bg"></div>
+        <div class="container cta-content">
+            <h2 class="text-balance">Tu nuevo comienzo está a un clic de distancia</h2>
+            <p>Únete a miles de personas que ya están construyendo su futuro en Alemania con MygrateApp.</p>
+            
+            <a href="#" class="btn btn-primary btn-lg">Comenzar Ahora</a>
+            
+            <div class="cta-features">
+                <div class="cta-feature">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+                    <span>Sin costo</span>
+                </div>
+                <div class="cta-feature">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+                    <span>Fácil de usar</span>
+                </div>
+                <div class="cta-feature">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+                    <span>Información verificada</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacto" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="footer-logo-icon">M</div>
+                        <span class="footer-logo-text">MygrateApp</span>
+                    </div>
+                    <p>Facilitando la integración de migrantes y refugiados en Alemania con herramientas accesibles y apoyo continuo.</p>
+                </div>
+                
+                <div>
+                    <h4>Servicios</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Leyes</a></li>
+                        <li><a href="#">Ubicaciones</a></li>
+                        <li><a href="#">Frases</a></li>
+                        <li><a href="#">Guías</a></li>
+                        <li><a href="#">Trabajos</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4>Contacto</h4>
+                    <ul class="footer-contact">
+                        <li>info@mygrateapp.de</li>
+                        <li>Alemania</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2026 MygrateApp. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</div>
